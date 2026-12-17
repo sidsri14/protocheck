@@ -1,0 +1,31 @@
+{
+  "name": "protocheck",
+  "version": "0.1.0",
+  "description": "Audit JavaScript source for prototype-pollution shapes",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "protocheck": "bin/protocheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "prototype-pollution",
+    "javascript",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
